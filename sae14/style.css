@@ -1,0 +1,179 @@
+}
+
+
+.logo {
+
+  font-size: 40px;
+
+
+  font-weight: 700;
+
+
+  font-weight: 500;
+
+}
+
+.logo span {
+
+  color: var(--primary-color);
+
+@@ -115,7 +115,7 @@
+
+  color: var(--primary-color);
+
+}
+
+.text p {
+
+
+  max-width: 50%;
+
+
+  max-width: 45%;
+
+  margin: 20px 0;
+
+}
+
+.btn {
+
+@@ -183,72 +183,72 @@
+
+
+
+/* ------------------------------------------------------------------------ MEDIA QUERIES --------------------------------------------------------------------------------------*/
+
+
+
+
+@media all and (max-width: 768px) {
+
+
+@media all and (max-width: 1024px) {
+
+  header {
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    background: var(--primary-color);
+
+    color: var(--secondary-color);
+
+    padding: 5% 0;
+
+  }
+
+
+
+  ul {
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 100%;
+
+    background: black;
+
+    margin: 5px 0;
+
+    border-top: 2px solid var(--secondary-color);
+
+    border-bottom: 2px solid var(--secondary-color);
+
+  }
+
+
+
+  ul li a {
+
+    color: var(--secondary-color);
+
+  }
+
+
+
+  .logo {
+
+    font-size: 30px;
+
+  }
+
+
+
+  .logo span,
+
+  .active {
+
+    color: var(--secondary-color);
+
+  }
+
+
+
+  .quarter-circle {
+
+    display: none;
+
+  }
+
+
+
+  .right {
+
+    width: 100%;
+
+    text-align: center;
+
+  }
+
+
+
+  nav {
+
+    text-align: center;
+
+
+
+  }
+
+  nav button {
+
+    text-align: center;
+
+    border: 2px solid var(--secondary-color);
+
+    width: 160px;
+
+    margin: 5px;
+
+  }
+
+
+
+  .text {
+
+    padding: 5px;
+
+  }
+
+  .text h1 {
+
+    font-size: 20px;
+
+  }
+
+
+
+  .text p {
+
+    width: 90%;
+
+    max-width: unset;
+
+  }
+

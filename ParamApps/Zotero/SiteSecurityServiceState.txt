@@ -1,0 +1,2 @@
+repo.zotero.org:HSTS	0	18173	1601726657771,1,1
+www.zotero.org:HSTS	0	18173	1601726792311,1,1

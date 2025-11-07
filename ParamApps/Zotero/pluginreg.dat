@@ -1,0 +1,15 @@
+Generated File. Do not edit.
+
+[HEADER]
+Version|0.18t|$
+Arch|x86-msvc|$
+
+[PLUGINS]
+
+[INVALID]
+C:\Program Files (x86)\Adobe\Acrobat Reader DC\Reader\AIR\nppdf32.dll|$
+1556850806000|$
+C:\Program Files (x86)\Google\Update\1.3.34.11\npGoogleUpdate3.dll|$
+1567149495760|$
+C:\Program Files\Microsoft Office\root\VFS\ProgramFilesX86\Microsoft Office\Office16\NPSPWRAP.DLL|$
+1566925346215|$
